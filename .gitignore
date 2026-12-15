@@ -1,0 +1,21 @@
+# Vivado temporary/generated files
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+
+# Vivado logs
+*.jou
+*.log
+*.str
+
+# Simulation output
+*.wdb
+*.vcd
+
+# Temporary files
+*.tmp
+*.bak
