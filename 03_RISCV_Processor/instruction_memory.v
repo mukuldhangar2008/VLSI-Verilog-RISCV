@@ -19,12 +19,18 @@ module instruction_memory(
 reg [31:0] memory [0:255];
 
 initial begin
-    memory[0] = 32'h00500093; // ADDI x1,x0,5
-    memory[1] = 32'h00A00113; // ADDI x2,x0,10
-    memory[2] = 32'h002081B3; // ADD x3,x1,x2
-    memory[3] = 32'h00302023; // SW x3,0(x0)
-    memory[4] = 32'h00002203; // LW x4,0(x0)
-    memory[5] = 32'h0000006F; // JAL x0,0
+    memory[0]  = 32'h01000113;
+    memory[1]  = 32'h00000093;
+    memory[2]  = 32'h0000A183;
+    memory[3]  = 32'h0040A203;
+    memory[4]  = 32'h00325663;
+    memory[5]  = 32'h0040A023;
+    memory[6]  = 32'h0030A223;
+    memory[7]  = 32'h00408093;
+    memory[8]  = 32'hFE20C4E3;
+    memory[9]  = 32'hFFC10113;
+    memory[10] = 32'hFC204EE3;
+    memory[11] = 32'h0000006F;
 end
 
 assign instruction = memory[pc[9:2]];
