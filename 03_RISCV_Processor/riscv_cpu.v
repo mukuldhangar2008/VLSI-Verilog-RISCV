@@ -156,7 +156,7 @@ alu_32bit alu_unit(
 data_memory dmem_unit(
     .clk(clk),
     .mem_read(mem_read),
-    .mem_write(mem_write && !reset),
+    .mem_write(mem_write && !reset), //imp
     .address(alu_result),
     .write_data(read_data2),
     .read_data(mem_data)
@@ -198,7 +198,7 @@ next_pc_logic next_pc_unit(
     .imm(imm),
     .read_data1(read_data1),
     .branch(branch),
-    .branch_condition(condition_met),
+    .branch_condition(condition_met), // imp
     .jump(jump),
     .jump_reg(jump_reg),
     .target(target),
